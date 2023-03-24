@@ -9,9 +9,6 @@ Sa documentation actuelle et premiere est :
 https://dellusofbot-docs.simdif.com/
 💙💙❣️💙❣️💙❣️💙❣️💙❣️❣️💙❣️💙❣️💙❣️💙
 
-Sa chaîne youtube de tutoriels :
-https://youtube.com/@tutocreatediscordbot
-💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜💜
 
 Sa développeuse  :
 
@@ -19,5 +16,5 @@ Sa développeuse  :
 
 💓💓💜💓💜💓💜💓💜💓💜💓💜💓💜💓💜💓
 
-allez voir les tutoriels et la documentation pour savoir comment utiliser le  module,et créer vos bots !
+allez voir la/les documentations pour savoir comment utiliser le  module,et créer vos bots !
 💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗💗
